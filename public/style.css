@@ -1,0 +1,26 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #f0f2f5; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; display: flex; gap: 20px; }
+.sidebar { width: 300px; background: white; border-radius: 12px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.main { flex: 1; background: white; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+header { padding: 20px; border-bottom: 1px solid #eee; font-size: 1.5em; font-weight: bold; }
+.messages { flex: 1; padding: 20px; overflow-y: auto; }
+.message { margin: 10px 0; padding: 10px; background: #e3f2fd; border-radius: 12px; max-width: 80%; }
+.message.self { background: #c8e6c9; margin-left: auto; }
+.input-area { padding: 20px; border-top: 1px solid #eee; display: flex; gap: 10px; }
+input, button { padding: 12px; border: 1px solid #ddd; border-radius: 8px; }
+input { flex: 1; }
+button { background: #1976d2; color: white; cursor: pointer; }
+.online { font-size: 0.8em; color: #666; }
+.typing { font-style: italic; color: #888; padding: 10px; }
+
+.room { padding: 12px; cursor: pointer; border-bottom: 1px solid #eee; }
+.room:hover { background: #f0f0f0; }
+.room.active { background: #0066ff; color: white; font-weight: bold; }
+.room.active .online { color: #ccffff; }
+.overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7); color: white; font-size: 18px;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 9999;
+}
